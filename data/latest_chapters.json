@@ -1,5 +1,29 @@
 [
   {
+    "uid": "3_280",
+    "novelId": 3,
+    "novelTitle": "I Saved the Entire Sect by Slacking Off",
+    "num": 280,
+    "fullTitle": "Chapter 280: The Frail, the Weak, and the Injured",
+    "chapterTitle": "Chapter 280: The Frail, the Weak, and the Injured",
+    "link": "https://en.novelskyworld.com/2026/12/i-saved-entire-sect-by-slacking-off_01432056469.html",
+    "date": "2026-12-14T13:40:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3HXiq4YJgsc8wJky2KKNb8LkKjdzIZxG_7yZEBbE04uBKQiJCE4fcJLitMDqeWK-ux6GuwaTVGl7HoOjMEyIB0ugvA30NBnduE_pvtP38ioccb5sLHDoryyiYkIGUa090LP8qJB5fkyIgRlzYP8R2dOQXWrafvldsS_Cficnwy1HQMagLRhs4UGlZX5I/s320/I_Saved_the_Entire_Sect_by_Slacking_Off_Cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/i-saved-entire-sect-by-slacking-off.html"
+  },
+  {
+    "uid": "2_184",
+    "novelId": 2,
+    "novelTitle": "When the Entire Sect Read My Thoughts, the Plot Went Off the Rails",
+    "num": 184,
+    "fullTitle": "Chapter 184: The Cultivation World Has Its Own Superstitions—The Rodent Who Never Met a True Master",
+    "chapterTitle": "Chapter 184: The Cultivation World Has Its Own Superstitions—The Rodent Who Never Met a True Master",
+    "link": "https://en.novelskyworld.com/2027/01/chapter-184-cultivation-world-has-its.html",
+    "date": "2026-12-14T13:20:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6oiZ2NOc7iXSzqAOY0iXVpngFDBI680k3aPfAJwNiN8TFrCqFTk636ux667mWRDpjlI3MbsgtQsQHLDKrV3aO1Gb2o6rCkAWveIBkgI1fyEn5fDZHCjzB_SmZook0lGoPh0NMpbtVfuz_Y5w_URy30nPNo0A-syK0DogZEbVnRDyzI8FCIseJXJdpoidV/s0-rw/When%20the%20Entire%20Sect%20Read%20My%20Thoughts,%20the%20Plot%20Went%20Off%20the%20Rails.webp",
+    "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
+  },
+  {
     "uid": "4_168",
     "novelId": 4,
     "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
@@ -10,30 +34,6 @@
     "date": "2026-12-14T13:00:00+00:00",
     "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
     "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
-  },
-  {
-    "uid": "14_24",
-    "novelId": 14,
-    "novelTitle": "My Inner Voice Terrified My Rebel Family",
-    "num": 24,
-    "fullTitle": "Chapter 24: You’re Too Small to Handle This",
-    "chapterTitle": "Chapter 24: You’re Too Small to Handle This",
-    "link": "https://en.skyworldtl.com/2026/12/my-inner-voice-terrified-my-rebel_0435401002.html",
-    "date": "2026-12-14T13:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/my-inner-voice-terrified-my-rebel-family.webp?v=1796247272613",
-    "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
-  },
-  {
-    "uid": "8_58",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 58,
-    "fullTitle": "Chapter 58: Demon Eye Syndrome",
-    "chapterTitle": "Chapter 58: Demon Eye Syndrome",
-    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0840283197.html",
-    "date": "2026-12-14T13:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
   },
   {
     "uid": "7_60",
@@ -48,28 +48,16 @@
     "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
   },
   {
-    "uid": "11_40",
-    "novelId": 11,
-    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
-    "num": 40,
-    "fullTitle": "Chapter 40: The Azure Lotus Token and the Azure Lotus Sword Immortal",
-    "chapterTitle": "Chapter 40: The Azure Lotus Token and the Azure Lotus Sword Immortal",
-    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01164383481.html",
+    "uid": "14_24",
+    "novelId": 14,
+    "novelTitle": "My Inner Voice Terrified My Rebel Family",
+    "num": 24,
+    "fullTitle": "Chapter 24: You’re Too Small to Handle This",
+    "chapterTitle": "Chapter 24: You’re Too Small to Handle This",
+    "link": "https://en.skyworldtl.com/2026/12/my-inner-voice-terrified-my-rebel_0435401002.html",
     "date": "2026-12-14T13:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
-    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
-  },
-  {
-    "uid": "10_46",
-    "novelId": 10,
-    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
-    "num": 46,
-    "fullTitle": "Chapter 46: My Lucky Day",
-    "chapterTitle": "Chapter 46: My Lucky Day",
-    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0836560669.html",
-    "date": "2026-12-14T13:00:00+00:00",
-    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
-    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/my-inner-voice-terrified-my-rebel-family.webp?v=1796247272613",
+    "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
   },
   {
     "uid": "9_48",
@@ -94,6 +82,54 @@
     "date": "2026-12-14T13:00:00+00:00",
     "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
     "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+  },
+  {
+    "uid": "10_46",
+    "novelId": 10,
+    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
+    "num": 46,
+    "fullTitle": "Chapter 46: My Lucky Day",
+    "chapterTitle": "Chapter 46: My Lucky Day",
+    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0836560669.html",
+    "date": "2026-12-14T13:00:00+00:00",
+    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
+    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+  },
+  {
+    "uid": "1_184",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 184,
+    "fullTitle": "Chapter 184: Grasping with Both Hands, Both Hands Must Be Firm",
+    "chapterTitle": "Chapter 184: Grasping with Both Hands, Both Hands Must Be Firm",
+    "link": "https://en.novelskyworld.com/2027/01/chapter-184-grasping-with-both-hands.html",
+    "date": "2026-12-14T13:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+  },
+  {
+    "uid": "8_58",
+    "novelId": 8,
+    "novelTitle": "My Childhood Friends Are All Game Bosses",
+    "num": 58,
+    "fullTitle": "Chapter 58: Demon Eye Syndrome",
+    "chapterTitle": "Chapter 58: Demon Eye Syndrome",
+    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0840283197.html",
+    "date": "2026-12-14T13:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
+    "uid": "11_40",
+    "novelId": 11,
+    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
+    "num": 40,
+    "fullTitle": "Chapter 40: The Azure Lotus Token and the Azure Lotus Sword Immortal",
+    "chapterTitle": "Chapter 40: The Azure Lotus Token and the Azure Lotus Sword Immortal",
+    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01164383481.html",
+    "date": "2026-12-14T13:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
+    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
     "uid": "5_185",
@@ -144,16 +180,16 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "12_37",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 37,
-    "fullTitle": "Chapter 37: Someone Else's Wife and a Shrewd Bargain",
-    "chapterTitle": "Chapter 37: Someone Else's Wife and a Shrewd Bargain",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01849165972.html",
+    "uid": "7_59",
+    "novelId": 7,
+    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
+    "num": 59,
+    "fullTitle": "Chapter 59: The Cultivator Who Slays His Wife to Prove His Dao (Part 7)",
+    "chapterTitle": "Chapter 59: The Cultivator Who Slays His Wife to Prove His Dao (Part 7)",
+    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01103436572.html",
     "date": "2026-12-14T06:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
   },
   {
     "uid": "13_30",
@@ -168,16 +204,16 @@
     "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
   },
   {
-    "uid": "14_23",
-    "novelId": 14,
-    "novelTitle": "My Inner Voice Terrified My Rebel Family",
-    "num": 23,
-    "fullTitle": "Chapter 23: Yue'er Warms Her Mother's Bed",
-    "chapterTitle": "Chapter 23: Yue'er Warms Her Mother's Bed",
-    "link": "https://en.skyworldtl.com/2026/12/my-inner-voice-terrified-my-rebel_01882644942.html",
+    "uid": "12_37",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 37,
+    "fullTitle": "Chapter 37: Someone Else's Wife and a Shrewd Bargain",
+    "chapterTitle": "Chapter 37: Someone Else's Wife and a Shrewd Bargain",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01849165972.html",
     "date": "2026-12-14T06:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/my-inner-voice-terrified-my-rebel-family.webp?v=1796247272613",
-    "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
   },
   {
     "uid": "10_45",
@@ -190,6 +226,18 @@
     "date": "2026-12-14T06:00:00+00:00",
     "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
     "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+  },
+  {
+    "uid": "1_183",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 183,
+    "fullTitle": "Chapter 183: A Brutal Lashing and Bitter Tears",
+    "chapterTitle": "Chapter 183: A Brutal Lashing and Bitter Tears",
+    "link": "https://en.novelskyworld.com/2027/01/chapter-183-brutal-lashing-and-bitter.html",
+    "date": "2026-12-14T06:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
   },
   {
     "uid": "11_39",
@@ -240,28 +288,16 @@
     "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   },
   {
-    "uid": "7_59",
-    "novelId": 7,
-    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
-    "num": 59,
-    "fullTitle": "Chapter 59: The Cultivator Who Slays His Wife to Prove His Dao (Part 7)",
-    "chapterTitle": "Chapter 59: The Cultivator Who Slays His Wife to Prove His Dao (Part 7)",
-    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01103436572.html",
+    "uid": "14_23",
+    "novelId": 14,
+    "novelTitle": "My Inner Voice Terrified My Rebel Family",
+    "num": 23,
+    "fullTitle": "Chapter 23: Yue'er Warms Her Mother's Bed",
+    "chapterTitle": "Chapter 23: Yue'er Warms Her Mother's Bed",
+    "link": "https://en.skyworldtl.com/2026/12/my-inner-voice-terrified-my-rebel_01882644942.html",
     "date": "2026-12-14T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
-  },
-  {
-    "uid": "1_183",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 183,
-    "fullTitle": "Chapter 183: A Brutal Lashing and Bitter Tears",
-    "chapterTitle": "Chapter 183: A Brutal Lashing and Bitter Tears",
-    "link": "https://en.novelskyworld.com/2027/01/chapter-183-brutal-lashing-and-bitter.html",
-    "date": "2026-12-14T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/my-inner-voice-terrified-my-rebel-family.webp?v=1796247272613",
+    "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
   },
   {
     "uid": "13_29",
@@ -336,42 +372,6 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "7_58",
-    "novelId": 7,
-    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
-    "num": 58,
-    "fullTitle": "Chapter 58: The Cultivator Who Slays His Wife to Prove His Dao (Part 6)",
-    "chapterTitle": "Chapter 58: The Cultivator Who Slays His Wife to Prove His Dao (Part 6)",
-    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_070769552.html",
-    "date": "2026-12-13T13:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
-  },
-  {
-    "uid": "9_46",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 46,
-    "fullTitle": "Chapter 46: He Is the Jinyiwei, Lin Fan!",
-    "chapterTitle": "Chapter 46: He Is the Jinyiwei, Lin Fan!",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0758392726.html",
-    "date": "2026-12-13T13:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
-  },
-  {
-    "uid": "1_182",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 182,
-    "fullTitle": "Chapter 182: Stripping Chen Qingwan Bare",
-    "chapterTitle": "Chapter 182: Stripping Chen Qingwan Bare",
-    "link": "https://en.novelskyworld.com/2027/01/chapter-182-stripping-chen-qingwan-bare.html",
-    "date": "2026-12-13T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
-  },
-  {
     "uid": "12_36",
     "novelId": 12,
     "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
@@ -382,18 +382,6 @@
     "date": "2026-12-13T13:00:00+00:00",
     "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
     "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
-  },
-  {
-    "uid": "11_38",
-    "novelId": 11,
-    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
-    "num": 38,
-    "fullTitle": "Chapter 38: In the Wrong Room",
-    "chapterTitle": "Chapter 38: In the Wrong Room",
-    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01194540642.html",
-    "date": "2026-12-13T13:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
-    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
     "uid": "4_166",
@@ -420,6 +408,18 @@
     "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
   },
   {
+    "uid": "7_58",
+    "novelId": 7,
+    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
+    "num": 58,
+    "fullTitle": "Chapter 58: The Cultivator Who Slays His Wife to Prove His Dao (Part 6)",
+    "chapterTitle": "Chapter 58: The Cultivator Who Slays His Wife to Prove His Dao (Part 6)",
+    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_070769552.html",
+    "date": "2026-12-13T13:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
+  },
+  {
     "uid": "8_56",
     "novelId": 8,
     "novelTitle": "My Childhood Friends Are All Game Bosses",
@@ -430,6 +430,42 @@
     "date": "2026-12-13T13:00:00+00:00",
     "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
     "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
+    "uid": "1_182",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 182,
+    "fullTitle": "Chapter 182: Stripping Chen Qingwan Bare",
+    "chapterTitle": "Chapter 182: Stripping Chen Qingwan Bare",
+    "link": "https://en.novelskyworld.com/2027/01/chapter-182-stripping-chen-qingwan-bare.html",
+    "date": "2026-12-13T13:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+  },
+  {
+    "uid": "9_46",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 46,
+    "fullTitle": "Chapter 46: He Is the Jinyiwei, Lin Fan!",
+    "chapterTitle": "Chapter 46: He Is the Jinyiwei, Lin Fan!",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0758392726.html",
+    "date": "2026-12-13T13:00:00+00:00",
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
+  },
+  {
+    "uid": "11_38",
+    "novelId": 11,
+    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
+    "num": 38,
+    "fullTitle": "Chapter 38: In the Wrong Room",
+    "chapterTitle": "Chapter 38: In the Wrong Room",
+    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01194540642.html",
+    "date": "2026-12-13T13:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
+    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
     "uid": "14_22",
@@ -492,18 +528,6 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "9_45",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 45,
-    "fullTitle": "Chapter 45: An Insufferably Vulgar Essay",
-    "chapterTitle": "Chapter 45: An Insufferably Vulgar Essay",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_01503805566.html",
-    "date": "2026-12-13T06:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
-  },
-  {
     "uid": "7_57",
     "novelId": 7,
     "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
@@ -516,52 +540,16 @@
     "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
   },
   {
-    "uid": "11_37",
-    "novelId": 11,
-    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
-    "num": 37,
-    "fullTitle": "Chapter 37: Ye Changtian Must Die!",
-    "chapterTitle": "Chapter 37: Ye Changtian Must Die!",
-    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01597093303.html",
+    "uid": "9_45",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 45,
+    "fullTitle": "Chapter 45: An Insufferably Vulgar Essay",
+    "chapterTitle": "Chapter 45: An Insufferably Vulgar Essay",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_01503805566.html",
     "date": "2026-12-13T06:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
-    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
-  },
-  {
-    "uid": "4_165",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 165,
-    "fullTitle": "Chapter 165: He Touched Master's Hand?!",
-    "chapterTitle": "Chapter 165: He Touched Master's Hand?!",
-    "link": "https://en.skyworldtl.com/2026/11/the-villain-disciples-are-all-simps_0134840920.html",
-    "date": "2026-12-13T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
-  },
-  {
-    "uid": "8_55",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 55,
-    "fullTitle": "Chapter 55: The Closure of the Black Abyss Well",
-    "chapterTitle": "Chapter 55: The Closure of the Black Abyss Well",
-    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0317973284.html",
-    "date": "2026-12-13T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
-  },
-  {
-    "uid": "12_35",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 35,
-    "fullTitle": "Chapter 35: How to Use the Dream-Weaving Mirror",
-    "chapterTitle": "Chapter 35: How to Use the Dream-Weaving Mirror",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01042853010.html",
-    "date": "2026-12-13T06:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
   },
   {
     "uid": "14_21",
@@ -576,6 +564,18 @@
     "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
   },
   {
+    "uid": "8_55",
+    "novelId": 8,
+    "novelTitle": "My Childhood Friends Are All Game Bosses",
+    "num": 55,
+    "fullTitle": "Chapter 55: The Closure of the Black Abyss Well",
+    "chapterTitle": "Chapter 55: The Closure of the Black Abyss Well",
+    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0317973284.html",
+    "date": "2026-12-13T06:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
     "uid": "10_43",
     "novelId": 10,
     "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
@@ -586,6 +586,30 @@
     "date": "2026-12-13T06:00:00+00:00",
     "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
     "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+  },
+  {
+    "uid": "4_165",
+    "novelId": 4,
+    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
+    "num": 165,
+    "fullTitle": "Chapter 165: He Touched Master's Hand?!",
+    "chapterTitle": "Chapter 165: He Touched Master's Hand?!",
+    "link": "https://en.skyworldtl.com/2026/11/the-villain-disciples-are-all-simps_0134840920.html",
+    "date": "2026-12-13T06:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
+  },
+  {
+    "uid": "11_37",
+    "novelId": 11,
+    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
+    "num": 37,
+    "fullTitle": "Chapter 37: Ye Changtian Must Die!",
+    "chapterTitle": "Chapter 37: Ye Changtian Must Die!",
+    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01597093303.html",
+    "date": "2026-12-13T06:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
+    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
     "uid": "1_181",
@@ -610,6 +634,18 @@
     "date": "2026-12-13T06:00:00+00:00",
     "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/transmigrated-as-the-villain-the-yandere-heroines-throw-themselves-at-me.webp?v=1795996245583",
     "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
+  },
+  {
+    "uid": "12_35",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 35,
+    "fullTitle": "Chapter 35: How to Use the Dream-Weaving Mirror",
+    "chapterTitle": "Chapter 35: How to Use the Dream-Weaving Mirror",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01042853010.html",
+    "date": "2026-12-13T06:00:00+00:00",
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
   },
   {
     "uid": "13_27",
@@ -684,64 +720,16 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "9_44",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 44,
-    "fullTitle": "Chapter 44: Ouyang Wen, the Grandmaster of Literature",
-    "chapterTitle": "Chapter 44: Ouyang Wen, the Grandmaster of Literature",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0820856273.html",
+    "uid": "7_56",
+    "novelId": 7,
+    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
+    "num": 56,
+    "fullTitle": "Chapter 56: The Cultivator Who Slays His Wife to Prove His Dao (Part 4)",
+    "chapterTitle": "Chapter 56: The Cultivator Who Slays His Wife to Prove His Dao (Part 4)",
+    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_0314463664.html",
     "date": "2026-12-12T13:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
-  },
-  {
-    "uid": "4_164",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 164,
-    "fullTitle": "Chapter 164: Who Could Resist?",
-    "chapterTitle": "Chapter 164: Who Could Resist?",
-    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_01868957521.html",
-    "date": "2026-12-12T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
-  },
-  {
-    "uid": "12_34",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 34,
-    "fullTitle": "Chapter 34: Yanyun City",
-    "chapterTitle": "Chapter 34: Yanyun City",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01319810150.html",
-    "date": "2026-12-12T13:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
-  },
-  {
-    "uid": "1_180",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 180,
-    "fullTitle": "Chapter 180: Chen Qingwan's Tattoo",
-    "chapterTitle": "Chapter 180: Chen Qingwan's Tattoo",
-    "link": "https://en.novelskyworld.com/2027/01/chapter-180-chen-qingwans-tattoo.html",
-    "date": "2026-12-12T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
-  },
-  {
-    "uid": "10_42",
-    "novelId": 10,
-    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
-    "num": 42,
-    "fullTitle": "Chapter 42: The Genius List",
-    "chapterTitle": "Chapter 42: The Genius List",
-    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_01282950521.html",
-    "date": "2026-12-12T13:00:00+00:00",
-    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
-    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
   },
   {
     "uid": "14_20",
@@ -756,6 +744,30 @@
     "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
   },
   {
+    "uid": "12_34",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 34,
+    "fullTitle": "Chapter 34: Yanyun City",
+    "chapterTitle": "Chapter 34: Yanyun City",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01319810150.html",
+    "date": "2026-12-12T13:00:00+00:00",
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+  },
+  {
+    "uid": "9_44",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 44,
+    "fullTitle": "Chapter 44: Ouyang Wen, the Grandmaster of Literature",
+    "chapterTitle": "Chapter 44: Ouyang Wen, the Grandmaster of Literature",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0820856273.html",
+    "date": "2026-12-12T13:00:00+00:00",
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
+  },
+  {
     "uid": "11_36",
     "novelId": 11,
     "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
@@ -768,16 +780,28 @@
     "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
-    "uid": "7_56",
-    "novelId": 7,
-    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
-    "num": 56,
-    "fullTitle": "Chapter 56: The Cultivator Who Slays His Wife to Prove His Dao (Part 4)",
-    "chapterTitle": "Chapter 56: The Cultivator Who Slays His Wife to Prove His Dao (Part 4)",
-    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_0314463664.html",
+    "uid": "4_164",
+    "novelId": 4,
+    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
+    "num": 164,
+    "fullTitle": "Chapter 164: Who Could Resist?",
+    "chapterTitle": "Chapter 164: Who Could Resist?",
+    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_01868957521.html",
     "date": "2026-12-12T13:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
+  },
+  {
+    "uid": "1_180",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 180,
+    "fullTitle": "Chapter 180: Chen Qingwan's Tattoo",
+    "chapterTitle": "Chapter 180: Chen Qingwan's Tattoo",
+    "link": "https://en.novelskyworld.com/2027/01/chapter-180-chen-qingwans-tattoo.html",
+    "date": "2026-12-12T13:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
   },
   {
     "uid": "8_54",
@@ -790,6 +814,18 @@
     "date": "2026-12-12T13:00:00+00:00",
     "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
     "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
+    "uid": "10_42",
+    "novelId": 10,
+    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
+    "num": 42,
+    "fullTitle": "Chapter 42: The Genius List",
+    "chapterTitle": "Chapter 42: The Genius List",
+    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_01282950521.html",
+    "date": "2026-12-12T13:00:00+00:00",
+    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
+    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
   },
   {
     "uid": "6_139",
@@ -840,16 +876,16 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "4_163",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 163,
-    "fullTitle": "Chapter 163: How Could You Be So Cruel?!",
-    "chapterTitle": "Chapter 163: How Could You Be So Cruel?!",
-    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_01336571029.html",
+    "uid": "1_179",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 179,
+    "fullTitle": "Chapter 179: Is Such Reckless Abandon Not Exhilarating?",
+    "chapterTitle": "Chapter 179: Is Such Reckless Abandon Not Exhilarating?",
+    "link": "https://en.novelskyworld.com/2027/01/chapter-179-is-such-reckless-abandon.html",
     "date": "2026-12-12T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
   },
   {
     "uid": "14_19",
@@ -864,28 +900,16 @@
     "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
   },
   {
-    "uid": "10_41",
-    "novelId": 10,
-    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
-    "num": 41,
-    "fullTitle": "Chapter 41: She's Fallen for Me",
-    "chapterTitle": "Chapter 41: She's Fallen for Me",
-    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0543943121.html",
+    "uid": "4_163",
+    "novelId": 4,
+    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
+    "num": 163,
+    "fullTitle": "Chapter 163: How Could You Be So Cruel?!",
+    "chapterTitle": "Chapter 163: How Could You Be So Cruel?!",
+    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_01336571029.html",
     "date": "2026-12-12T06:00:00+00:00",
-    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
-    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
-  },
-  {
-    "uid": "12_33",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 33,
-    "fullTitle": "Chapter 33: A Simple Matter of Lights Out",
-    "chapterTitle": "Chapter 33: A Simple Matter of Lights Out",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01655755965.html",
-    "date": "2026-12-12T06:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   },
   {
     "uid": "13_26",
@@ -900,28 +924,16 @@
     "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
   },
   {
-    "uid": "8_53",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 53,
-    "fullTitle": "Chapter 53: Second Form",
-    "chapterTitle": "Chapter 53: Second Form",
-    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_01709004326.html",
+    "uid": "12_33",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 33,
+    "fullTitle": "Chapter 33: A Simple Matter of Lights Out",
+    "chapterTitle": "Chapter 33: A Simple Matter of Lights Out",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01655755965.html",
     "date": "2026-12-12T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
-  },
-  {
-    "uid": "7_55",
-    "novelId": 7,
-    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
-    "num": 55,
-    "fullTitle": "Chapter 55: The Cultivator Who Slays His Wife to Prove His Dao (Part 3)",
-    "chapterTitle": "Chapter 55: The Cultivator Who Slays His Wife to Prove His Dao (Part 3)",
-    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01774074872.html",
-    "date": "2026-12-12T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
   },
   {
     "uid": "9_43",
@@ -936,6 +948,18 @@
     "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
   },
   {
+    "uid": "7_55",
+    "novelId": 7,
+    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
+    "num": 55,
+    "fullTitle": "Chapter 55: The Cultivator Who Slays His Wife to Prove His Dao (Part 3)",
+    "chapterTitle": "Chapter 55: The Cultivator Who Slays His Wife to Prove His Dao (Part 3)",
+    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01774074872.html",
+    "date": "2026-12-12T06:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
+  },
+  {
     "uid": "11_35",
     "novelId": 11,
     "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
@@ -948,16 +972,28 @@
     "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
-    "uid": "1_179",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 179,
-    "fullTitle": "Chapter 179: Is Such Reckless Abandon Not Exhilarating?",
-    "chapterTitle": "Chapter 179: Is Such Reckless Abandon Not Exhilarating?",
-    "link": "https://en.novelskyworld.com/2027/01/chapter-179-is-such-reckless-abandon.html",
+    "uid": "8_53",
+    "novelId": 8,
+    "novelTitle": "My Childhood Friends Are All Game Bosses",
+    "num": 53,
+    "fullTitle": "Chapter 53: Second Form",
+    "chapterTitle": "Chapter 53: Second Form",
+    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_01709004326.html",
     "date": "2026-12-12T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
+    "uid": "10_41",
+    "novelId": 10,
+    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
+    "num": 41,
+    "fullTitle": "Chapter 41: She's Fallen for Me",
+    "chapterTitle": "Chapter 41: She's Fallen for Me",
+    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0543943121.html",
+    "date": "2026-12-12T06:00:00+00:00",
+    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
+    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
   },
   {
     "uid": "13_25",
@@ -1032,16 +1068,64 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "4_162",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 162,
-    "fullTitle": "Chapter 162: How Could You Agree?",
-    "chapterTitle": "Chapter 162: How Could You Agree?",
-    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_01100570024.html",
+    "uid": "14_18",
+    "novelId": 14,
+    "novelTitle": "My Inner Voice Terrified My Rebel Family",
+    "num": 18,
+    "fullTitle": "Chapter 18: Omens from the Heavens",
+    "chapterTitle": "Chapter 18: Omens from the Heavens",
+    "link": "https://en.skyworldtl.com/2026/12/my-inner-voice-terrified-my-rebel_01652013601.html",
     "date": "2026-12-11T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/my-inner-voice-terrified-my-rebel-family.webp?v=1796247272613",
+    "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
+  },
+  {
+    "uid": "12_32",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 32,
+    "fullTitle": "Chapter 32: The Primordial Chaos Immortal Physique",
+    "chapterTitle": "Chapter 32: The Primordial Chaos Immortal Physique",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_0119852462.html",
+    "date": "2026-12-11T13:00:00+00:00",
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+  },
+  {
+    "uid": "9_42",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 42,
+    "fullTitle": "Chapter 42: Thrashing the Heir Apparent in Public",
+    "chapterTitle": "Chapter 42: Thrashing the Heir Apparent in Public",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0130161495.html",
+    "date": "2026-12-11T13:00:00+00:00",
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
+  },
+  {
+    "uid": "8_52",
+    "novelId": 8,
+    "novelTitle": "My Childhood Friends Are All Game Bosses",
+    "num": 52,
+    "fullTitle": "Chapter 52: The True Caliber of the World’s First No-Hit F2P Legend",
+    "chapterTitle": "Chapter 52: The True Caliber of the World’s First No-Hit F2P Legend",
+    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0825822980.html",
+    "date": "2026-12-11T13:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
+    "uid": "1_178",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 178,
+    "fullTitle": "Chapter 178: The Poetry Demon",
+    "chapterTitle": "Chapter 178: The Poetry Demon",
+    "link": "https://en.novelskyworld.com/2027/01/chapter-178-poetry-demon.html",
+    "date": "2026-12-11T13:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
   },
   {
     "uid": "10_40",
@@ -1068,16 +1152,16 @@
     "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
-    "uid": "8_52",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 52,
-    "fullTitle": "Chapter 52: The True Caliber of the World’s First No-Hit F2P Legend",
-    "chapterTitle": "Chapter 52: The True Caliber of the World’s First No-Hit F2P Legend",
-    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0825822980.html",
+    "uid": "4_162",
+    "novelId": 4,
+    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
+    "num": 162,
+    "fullTitle": "Chapter 162: How Could You Agree?",
+    "chapterTitle": "Chapter 162: How Could You Agree?",
+    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_01100570024.html",
     "date": "2026-12-11T13:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   },
   {
     "uid": "7_54",
@@ -1092,52 +1176,16 @@
     "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
   },
   {
-    "uid": "1_178",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 178,
-    "fullTitle": "Chapter 178: The Poetry Demon",
-    "chapterTitle": "Chapter 178: The Poetry Demon",
-    "link": "https://en.novelskyworld.com/2027/01/chapter-178-poetry-demon.html",
-    "date": "2026-12-11T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
-  },
-  {
-    "uid": "9_42",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 42,
-    "fullTitle": "Chapter 42: Thrashing the Heir Apparent in Public",
-    "chapterTitle": "Chapter 42: Thrashing the Heir Apparent in Public",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0130161495.html",
-    "date": "2026-12-11T13:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
-  },
-  {
-    "uid": "12_32",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 32,
-    "fullTitle": "Chapter 32: The Primordial Chaos Immortal Physique",
-    "chapterTitle": "Chapter 32: The Primordial Chaos Immortal Physique",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_0119852462.html",
-    "date": "2026-12-11T13:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
-  },
-  {
-    "uid": "14_18",
-    "novelId": 14,
-    "novelTitle": "My Inner Voice Terrified My Rebel Family",
-    "num": 18,
-    "fullTitle": "Chapter 18: Omens from the Heavens",
-    "chapterTitle": "Chapter 18: Omens from the Heavens",
-    "link": "https://en.skyworldtl.com/2026/12/my-inner-voice-terrified-my-rebel_01652013601.html",
-    "date": "2026-12-11T13:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/my-inner-voice-terrified-my-rebel-family.webp?v=1796247272613",
-    "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
+    "uid": "5_176",
+    "novelId": 5,
+    "novelTitle": "Severing Ties: The Sect Regrets My Departure",
+    "num": 176,
+    "fullTitle": "Chapter 176: Jiang Xun of Azure Profound? He Is Not Worthy of Comparison to Gu Xiu",
+    "chapterTitle": "Chapter 176: Jiang Xun of Azure Profound? He Is Not Worthy of Comparison to Gu Xiu",
+    "link": "https://en.novelskyworld.com/2026/12/confined-in-forbidden-ground-for-500_0959759786.html",
+    "date": "2026-12-11T09:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/severing-ties-the-sect-regrets-my-departure.webp",
+    "novelLink": "https://en.skyworldtl.com/p/confined-in-forbidden-ground-for-500.html"
   },
   {
     "uid": "6_137",
@@ -1150,18 +1198,6 @@
     "date": "2026-12-11T09:00:00+00:00",
     "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/great-ming-corrupt-official-drags-a-coffin.webp",
     "novelLink": "https://en.skyworldtl.com/p/great-ming-corrupt-official-drags.html"
-  },
-  {
-    "uid": "5_176",
-    "novelId": 5,
-    "novelTitle": "Severing Ties: The Sect Regrets My Departure",
-    "num": 176,
-    "fullTitle": "Chapter 176: Jiang Xun of Azure Profound? He Is Not Worthy of Comparison to Gu Xiu",
-    "chapterTitle": "Chapter 176: Jiang Xun of Azure Profound? He Is Not Worthy of Comparison to Gu Xiu",
-    "link": "https://en.novelskyworld.com/2026/12/confined-in-forbidden-ground-for-500_0959759786.html",
-    "date": "2026-12-11T09:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/severing-ties-the-sect-regrets-my-departure.webp",
-    "novelLink": "https://en.skyworldtl.com/p/confined-in-forbidden-ground-for-500.html"
   },
   {
     "uid": "3_273",
@@ -1188,6 +1224,54 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
+    "uid": "9_41",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 41,
+    "fullTitle": "Chapter 41: The Estate of County Mistress Fengping",
+    "chapterTitle": "Chapter 41: The Estate of County Mistress Fengping",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_01080295946.html",
+    "date": "2026-12-11T06:00:00+00:00",
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
+  },
+  {
+    "uid": "12_31",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 31,
+    "fullTitle": "Chapter 31: What Is the Meaning of Leaving Three Hundred Spirit Stones?",
+    "chapterTitle": "Chapter 31: What Is the Meaning of Leaving Three Hundred Spirit Stones?",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_0171201979.html",
+    "date": "2026-12-11T06:00:00+00:00",
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+  },
+  {
+    "uid": "8_51",
+    "novelId": 8,
+    "novelTitle": "My Childhood Friends Are All Game Bosses",
+    "num": 51,
+    "fullTitle": "Chapter 51: Irrelevant to the Dead",
+    "chapterTitle": "Chapter 51: Irrelevant to the Dead",
+    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0345265534.html",
+    "date": "2026-12-11T06:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
+    "uid": "13_24",
+    "novelId": 13,
+    "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
+    "num": 24,
+    "fullTitle": "Chapter 24: No, She’s My Ancestor",
+    "chapterTitle": "Chapter 24: No, She’s My Ancestor",
+    "link": "https://en.skyworldtl.com/2026/12/transmigrated-as-villain-yandere_01021153263.html",
+    "date": "2026-12-11T06:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/transmigrated-as-the-villain-the-yandere-heroines-throw-themselves-at-me.webp?v=1795996245583",
+    "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
+  },
+  {
     "uid": "14_17",
     "novelId": 14,
     "novelTitle": "My Inner Voice Terrified My Rebel Family",
@@ -1212,16 +1296,16 @@
     "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
   },
   {
-    "uid": "1_177",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 177,
-    "fullTitle": "Chapter 177: Zhuyu, the Flower Champion",
-    "chapterTitle": "Chapter 177: Zhuyu, the Flower Champion",
-    "link": "https://en.novelskyworld.com/2027/01/chapter-177-zhuyu-flower-champion.html",
+    "uid": "4_161",
+    "novelId": 4,
+    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
+    "num": 161,
+    "fullTitle": "Chapter 161: None of You Are Leaving",
+    "chapterTitle": "Chapter 161: None of You Are Leaving",
+    "link": "https://en.skyworldtl.com/2026/11/the-villain-disciples-are-all-simps_01329268770.html",
     "date": "2026-12-11T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   },
   {
     "uid": "11_33",
@@ -1236,40 +1320,16 @@
     "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
-    "uid": "13_24",
-    "novelId": 13,
-    "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
-    "num": 24,
-    "fullTitle": "Chapter 24: No, She’s My Ancestor",
-    "chapterTitle": "Chapter 24: No, She’s My Ancestor",
-    "link": "https://en.skyworldtl.com/2026/12/transmigrated-as-villain-yandere_01021153263.html",
+    "uid": "1_177",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 177,
+    "fullTitle": "Chapter 177: Zhuyu, the Flower Champion",
+    "chapterTitle": "Chapter 177: Zhuyu, the Flower Champion",
+    "link": "https://en.novelskyworld.com/2027/01/chapter-177-zhuyu-flower-champion.html",
     "date": "2026-12-11T06:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/transmigrated-as-the-villain-the-yandere-heroines-throw-themselves-at-me.webp?v=1795996245583",
-    "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
-  },
-  {
-    "uid": "9_41",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 41,
-    "fullTitle": "Chapter 41: The Estate of County Mistress Fengping",
-    "chapterTitle": "Chapter 41: The Estate of County Mistress Fengping",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_01080295946.html",
-    "date": "2026-12-11T06:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
-  },
-  {
-    "uid": "4_161",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 161,
-    "fullTitle": "Chapter 161: None of You Are Leaving",
-    "chapterTitle": "Chapter 161: None of You Are Leaving",
-    "link": "https://en.skyworldtl.com/2026/11/the-villain-disciples-are-all-simps_01329268770.html",
-    "date": "2026-12-11T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
   },
   {
     "uid": "10_39",
@@ -1282,30 +1342,6 @@
     "date": "2026-12-11T06:00:00+00:00",
     "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
     "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
-  },
-  {
-    "uid": "8_51",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 51,
-    "fullTitle": "Chapter 51: Irrelevant to the Dead",
-    "chapterTitle": "Chapter 51: Irrelevant to the Dead",
-    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0345265534.html",
-    "date": "2026-12-11T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
-  },
-  {
-    "uid": "12_31",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 31,
-    "fullTitle": "Chapter 31: What Is the Meaning of Leaving Three Hundred Spirit Stones?",
-    "chapterTitle": "Chapter 31: What Is the Meaning of Leaving Three Hundred Spirit Stones?",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_0171201979.html",
-    "date": "2026-12-11T06:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
   },
   {
     "uid": "13_23",
@@ -1392,18 +1428,6 @@
     "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
   },
   {
-    "uid": "7_52",
-    "novelId": 7,
-    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
-    "num": 52,
-    "fullTitle": "Chapter 52: Extra: The Prince Regent's Rebellion",
-    "chapterTitle": "Chapter 52: Extra: The Prince Regent's Rebellion",
-    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01390058369.html",
-    "date": "2026-12-10T13:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
-  },
-  {
     "uid": "9_40",
     "novelId": 9,
     "novelTitle": "From Castoff to Imperial Blade",
@@ -1416,6 +1440,30 @@
     "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
   },
   {
+    "uid": "4_160",
+    "novelId": 4,
+    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
+    "num": 160,
+    "fullTitle": "Chapter 160: What Kind of Master Am I in Your Eyes?",
+    "chapterTitle": "Chapter 160: What Kind of Master Am I in Your Eyes?",
+    "link": "https://en.skyworldtl.com/2026/11/the-villain-disciples-are-all-simps_0273306504.html",
+    "date": "2026-12-10T13:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
+  },
+  {
+    "uid": "8_50",
+    "novelId": 8,
+    "novelTitle": "My Childhood Friends Are All Game Bosses",
+    "num": 50,
+    "fullTitle": "Chapter 50: You Guys Have Already Started the Raid?",
+    "chapterTitle": "Chapter 50: You Guys Have Already Started the Raid?",
+    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_01717637085.html",
+    "date": "2026-12-10T13:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
     "uid": "10_38",
     "novelId": 10,
     "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
@@ -1426,6 +1474,18 @@
     "date": "2026-12-10T13:00:00+00:00",
     "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
     "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+  },
+  {
+    "uid": "7_52",
+    "novelId": 7,
+    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
+    "num": 52,
+    "fullTitle": "Chapter 52: Extra: The Prince Regent's Rebellion",
+    "chapterTitle": "Chapter 52: Extra: The Prince Regent's Rebellion",
+    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01390058369.html",
+    "date": "2026-12-10T13:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
   },
   {
     "uid": "12_30",
@@ -1462,30 +1522,6 @@
     "date": "2026-12-10T13:00:00+00:00",
     "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
     "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
-  },
-  {
-    "uid": "8_50",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 50,
-    "fullTitle": "Chapter 50: You Guys Have Already Started the Raid?",
-    "chapterTitle": "Chapter 50: You Guys Have Already Started the Raid?",
-    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_01717637085.html",
-    "date": "2026-12-10T13:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
-  },
-  {
-    "uid": "4_160",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 160,
-    "fullTitle": "Chapter 160: What Kind of Master Am I in Your Eyes?",
-    "chapterTitle": "Chapter 160: What Kind of Master Am I in Your Eyes?",
-    "link": "https://en.skyworldtl.com/2026/11/the-villain-disciples-are-all-simps_0273306504.html",
-    "date": "2026-12-10T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   },
   {
     "uid": "5_173",
@@ -1536,42 +1572,6 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "13_22",
-    "novelId": 13,
-    "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
-    "num": 22,
-    "fullTitle": "Chapter 22: Do You Want Me to Go?",
-    "chapterTitle": "Chapter 22: Do You Want Me to Go?",
-    "link": "https://en.skyworldtl.com/2026/12/transmigrated-as-villain-yandere_0809753704.html",
-    "date": "2026-12-10T06:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/transmigrated-as-the-villain-the-yandere-heroines-throw-themselves-at-me.webp?v=1795996245583",
-    "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
-  },
-  {
-    "uid": "1_175",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 175,
-    "fullTitle": "Chapter 175: Ten Thousand Deaths Cannot Atone",
-    "chapterTitle": "Chapter 175: Ten Thousand Deaths Cannot Atone",
-    "link": "https://en.novelskyworld.com/2027/01/chapter-175-ten-thousand-deaths-cannot.html",
-    "date": "2026-12-10T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
-  },
-  {
-    "uid": "12_29",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 29,
-    "fullTitle": "Chapter 29: Sister, Please Don't Look Back, I'm Really Your Senior Brother!",
-    "chapterTitle": "Chapter 29: Sister, Please Don't Look Back, I'm Really Your Senior Brother!",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01768362438.html",
-    "date": "2026-12-10T06:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
-  },
-  {
     "uid": "8_49",
     "novelId": 8,
     "novelTitle": "My Childhood Friends Are All Game Bosses",
@@ -1584,16 +1584,28 @@
     "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
   },
   {
-    "uid": "10_37",
-    "novelId": 10,
-    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
-    "num": 37,
-    "fullTitle": "Chapter 37: The Tower within His Mind",
-    "chapterTitle": "Chapter 37: The Tower within His Mind",
-    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0728112681.html",
+    "uid": "4_159",
+    "novelId": 4,
+    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
+    "num": 159,
+    "fullTitle": "Chapter 159: Oh, This Is Going to Be Delicious!",
+    "chapterTitle": "Chapter 159: Oh, This Is Going to Be Delicious!",
+    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_01788261441.html",
     "date": "2026-12-10T06:00:00+00:00",
-    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
-    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
+  },
+  {
+    "uid": "7_51",
+    "novelId": 7,
+    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
+    "num": 51,
+    "fullTitle": "Chapter 51: The Prince Regent's Rebellion (Part 26)",
+    "chapterTitle": "Chapter 51: The Prince Regent's Rebellion (Part 26)",
+    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01749187807.html",
+    "date": "2026-12-10T06:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
   },
   {
     "uid": "11_31",
@@ -1620,18 +1632,6 @@
     "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
   },
   {
-    "uid": "4_159",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 159,
-    "fullTitle": "Chapter 159: Oh, This Is Going to Be Delicious!",
-    "chapterTitle": "Chapter 159: Oh, This Is Going to Be Delicious!",
-    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_01788261441.html",
-    "date": "2026-12-10T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
-  },
-  {
     "uid": "14_15",
     "novelId": 14,
     "novelTitle": "My Inner Voice Terrified My Rebel Family",
@@ -1644,16 +1644,52 @@
     "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
   },
   {
-    "uid": "7_51",
-    "novelId": 7,
-    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
-    "num": 51,
-    "fullTitle": "Chapter 51: The Prince Regent's Rebellion (Part 26)",
-    "chapterTitle": "Chapter 51: The Prince Regent's Rebellion (Part 26)",
-    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01749187807.html",
+    "uid": "10_37",
+    "novelId": 10,
+    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
+    "num": 37,
+    "fullTitle": "Chapter 37: The Tower within His Mind",
+    "chapterTitle": "Chapter 37: The Tower within His Mind",
+    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0728112681.html",
     "date": "2026-12-10T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
+    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
+    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+  },
+  {
+    "uid": "1_175",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 175,
+    "fullTitle": "Chapter 175: Ten Thousand Deaths Cannot Atone",
+    "chapterTitle": "Chapter 175: Ten Thousand Deaths Cannot Atone",
+    "link": "https://en.novelskyworld.com/2027/01/chapter-175-ten-thousand-deaths-cannot.html",
+    "date": "2026-12-10T06:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+  },
+  {
+    "uid": "12_29",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 29,
+    "fullTitle": "Chapter 29: Sister, Please Don't Look Back, I'm Really Your Senior Brother!",
+    "chapterTitle": "Chapter 29: Sister, Please Don't Look Back, I'm Really Your Senior Brother!",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01768362438.html",
+    "date": "2026-12-10T06:00:00+00:00",
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+  },
+  {
+    "uid": "13_22",
+    "novelId": 13,
+    "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
+    "num": 22,
+    "fullTitle": "Chapter 22: Do You Want Me to Go?",
+    "chapterTitle": "Chapter 22: Do You Want Me to Go?",
+    "link": "https://en.skyworldtl.com/2026/12/transmigrated-as-villain-yandere_0809753704.html",
+    "date": "2026-12-10T06:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/transmigrated-as-the-villain-the-yandere-heroines-throw-themselves-at-me.webp?v=1795996245583",
+    "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
   },
   {
     "uid": "13_21",
@@ -1740,30 +1776,6 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "14_14",
-    "novelId": 14,
-    "novelTitle": "My Inner Voice Terrified My Rebel Family",
-    "num": 14,
-    "fullTitle": "Chapter 14: Simply Divorce the Heir",
-    "chapterTitle": "Chapter 14: Simply Divorce the Heir",
-    "link": "https://en.skyworldtl.com/2026/12/my-inner-voice-terrified-my-rebel_01673057694.html",
-    "date": "2026-12-09T13:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/my-inner-voice-terrified-my-rebel-family.webp?v=1796247272613",
-    "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
-  },
-  {
-    "uid": "7_50",
-    "novelId": 7,
-    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
-    "num": 50,
-    "fullTitle": "Chapter 50: The Prince Regent's Rebellion (Part 25)",
-    "chapterTitle": "Chapter 50: The Prince Regent's Rebellion (Part 25)",
-    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01404277390.html",
-    "date": "2026-12-09T13:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
-  },
-  {
     "uid": "12_28",
     "novelId": 12,
     "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
@@ -1774,54 +1786,6 @@
     "date": "2026-12-09T13:00:00+00:00",
     "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
     "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
-  },
-  {
-    "uid": "11_30",
-    "novelId": 11,
-    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
-    "num": 30,
-    "fullTitle": "Chapter 30: I Didn't Know You Had a Taste for This",
-    "chapterTitle": "Chapter 30: I Didn't Know You Had a Taste for This",
-    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01460072236.html",
-    "date": "2026-12-09T13:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
-    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
-  },
-  {
-    "uid": "9_38",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 38,
-    "fullTitle": "Chapter 38: Melodies of the Pleasure Quarters",
-    "chapterTitle": "Chapter 38: Melodies of the Pleasure Quarters",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_01902391683.html",
-    "date": "2026-12-09T13:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
-  },
-  {
-    "uid": "1_174",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 174,
-    "fullTitle": "Chapter 174: The Height of Contempt",
-    "chapterTitle": "Chapter 174: The Height of Contempt",
-    "link": "https://en.novelskyworld.com/2027/01/chapter-174-height-of-contempt.html",
-    "date": "2026-12-09T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
-  },
-  {
-    "uid": "8_48",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 48,
-    "fullTitle": "Chapter 48: Beyond Endurance",
-    "chapterTitle": "Chapter 48: Beyond Endurance",
-    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_01019944235.html",
-    "date": "2026-12-09T13:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
   },
   {
     "uid": "10_36",
@@ -1836,6 +1800,30 @@
     "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
   },
   {
+    "uid": "7_50",
+    "novelId": 7,
+    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
+    "num": 50,
+    "fullTitle": "Chapter 50: The Prince Regent's Rebellion (Part 25)",
+    "chapterTitle": "Chapter 50: The Prince Regent's Rebellion (Part 25)",
+    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01404277390.html",
+    "date": "2026-12-09T13:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
+  },
+  {
+    "uid": "11_30",
+    "novelId": 11,
+    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
+    "num": 30,
+    "fullTitle": "Chapter 30: I Didn't Know You Had a Taste for This",
+    "chapterTitle": "Chapter 30: I Didn't Know You Had a Taste for This",
+    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01460072236.html",
+    "date": "2026-12-09T13:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
+    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
+  },
+  {
     "uid": "4_158",
     "novelId": 4,
     "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
@@ -1846,6 +1834,54 @@
     "date": "2026-12-09T13:00:00+00:00",
     "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
     "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
+  },
+  {
+    "uid": "14_14",
+    "novelId": 14,
+    "novelTitle": "My Inner Voice Terrified My Rebel Family",
+    "num": 14,
+    "fullTitle": "Chapter 14: Simply Divorce the Heir",
+    "chapterTitle": "Chapter 14: Simply Divorce the Heir",
+    "link": "https://en.skyworldtl.com/2026/12/my-inner-voice-terrified-my-rebel_01673057694.html",
+    "date": "2026-12-09T13:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/my-inner-voice-terrified-my-rebel-family.webp?v=1796247272613",
+    "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
+  },
+  {
+    "uid": "1_174",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 174,
+    "fullTitle": "Chapter 174: The Height of Contempt",
+    "chapterTitle": "Chapter 174: The Height of Contempt",
+    "link": "https://en.novelskyworld.com/2027/01/chapter-174-height-of-contempt.html",
+    "date": "2026-12-09T13:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+  },
+  {
+    "uid": "9_38",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 38,
+    "fullTitle": "Chapter 38: Melodies of the Pleasure Quarters",
+    "chapterTitle": "Chapter 38: Melodies of the Pleasure Quarters",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_01902391683.html",
+    "date": "2026-12-09T13:00:00+00:00",
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
+  },
+  {
+    "uid": "8_48",
+    "novelId": 8,
+    "novelTitle": "My Childhood Friends Are All Game Bosses",
+    "num": 48,
+    "fullTitle": "Chapter 48: Beyond Endurance",
+    "chapterTitle": "Chapter 48: Beyond Endurance",
+    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_01019944235.html",
+    "date": "2026-12-09T13:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
   },
   {
     "uid": "3_268",
@@ -1860,18 +1896,6 @@
     "novelLink": "https://en.novelskyworld.com/p/i-saved-entire-sect-by-slacking-off.html"
   },
   {
-    "uid": "6_133",
-    "novelId": 6,
-    "novelTitle": "Great Ming: The Corrupt Official Drags a Coffin to Protest, Driving Emperor Hongwu Mad!",
-    "num": 133,
-    "fullTitle": "Chapter 133: Beyond the Meridian Gate, the Princes Offer Sacrifice",
-    "chapterTitle": "Chapter 133: Beyond the Meridian Gate, the Princes Offer Sacrifice",
-    "link": "https://en.skyworldtl.com/2026/12/great-ming-corrupt-official-drags_01305927884.html",
-    "date": "2026-12-09T09:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/great-ming-corrupt-official-drags-a-coffin.webp",
-    "novelLink": "https://en.skyworldtl.com/p/great-ming-corrupt-official-drags.html"
-  },
-  {
     "uid": "5_170",
     "novelId": 5,
     "novelTitle": "Severing Ties: The Sect Regrets My Departure",
@@ -1882,6 +1906,18 @@
     "date": "2026-12-09T09:00:00+00:00",
     "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/severing-ties-the-sect-regrets-my-departure.webp",
     "novelLink": "https://en.skyworldtl.com/p/confined-in-forbidden-ground-for-500.html"
+  },
+  {
+    "uid": "6_133",
+    "novelId": 6,
+    "novelTitle": "Great Ming: The Corrupt Official Drags a Coffin to Protest, Driving Emperor Hongwu Mad!",
+    "num": 133,
+    "fullTitle": "Chapter 133: Beyond the Meridian Gate, the Princes Offer Sacrifice",
+    "chapterTitle": "Chapter 133: Beyond the Meridian Gate, the Princes Offer Sacrifice",
+    "link": "https://en.skyworldtl.com/2026/12/great-ming-corrupt-official-drags_01305927884.html",
+    "date": "2026-12-09T09:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/great-ming-corrupt-official-drags-a-coffin.webp",
+    "novelLink": "https://en.skyworldtl.com/p/great-ming-corrupt-official-drags.html"
   },
   {
     "uid": "3_267",
@@ -1908,42 +1944,6 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "12_27",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 27,
-    "fullTitle": "Chapter 27: The Sacrificial Gambit",
-    "chapterTitle": "Chapter 27: The Sacrificial Gambit",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_087218186.html",
-    "date": "2026-12-09T06:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
-  },
-  {
-    "uid": "10_35",
-    "novelId": 10,
-    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
-    "num": 35,
-    "fullTitle": "Chapter 35: A Truly Underhanded Fellow",
-    "chapterTitle": "Chapter 35: A Truly Underhanded Fellow",
-    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0937065364.html",
-    "date": "2026-12-09T06:00:00+00:00",
-    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
-    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
-  },
-  {
-    "uid": "4_157",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 157,
-    "fullTitle": "Chapter 157: One Can’t Very Well Complain That the Master Isn’t Chaste Enough, Can One?",
-    "chapterTitle": "Chapter 157: One Can’t Very Well Complain That the Master Isn’t Chaste Enough, Can One?",
-    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_0698355553.html",
-    "date": "2026-12-09T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
-  },
-  {
     "uid": "13_20",
     "novelId": 13,
     "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
@@ -1956,16 +1956,16 @@
     "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
   },
   {
-    "uid": "11_29",
-    "novelId": 11,
-    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
-    "num": 29,
-    "fullTitle": "Chapter 29: Master Ye, You Are... Fierce!",
-    "chapterTitle": "Chapter 29: Master Ye, You Are... Fierce!",
-    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_0887396749.html",
+    "uid": "10_35",
+    "novelId": 10,
+    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
+    "num": 35,
+    "fullTitle": "Chapter 35: A Truly Underhanded Fellow",
+    "chapterTitle": "Chapter 35: A Truly Underhanded Fellow",
+    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0937065364.html",
     "date": "2026-12-09T06:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
-    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
+    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
+    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
   },
   {
     "uid": "9_37",
@@ -1992,6 +1992,18 @@
     "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
   },
   {
+    "uid": "8_47",
+    "novelId": 8,
+    "novelTitle": "My Childhood Friends Are All Game Bosses",
+    "num": 47,
+    "fullTitle": "Chapter 47: Prisoners of the Pit",
+    "chapterTitle": "Chapter 47: Prisoners of the Pit",
+    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0462345857.html",
+    "date": "2026-12-09T06:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
     "uid": "1_173",
     "novelId": 1,
     "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
@@ -2004,16 +2016,40 @@
     "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
   },
   {
-    "uid": "8_47",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 47,
-    "fullTitle": "Chapter 47: Prisoners of the Pit",
-    "chapterTitle": "Chapter 47: Prisoners of the Pit",
-    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0462345857.html",
+    "uid": "12_27",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 27,
+    "fullTitle": "Chapter 27: The Sacrificial Gambit",
+    "chapterTitle": "Chapter 27: The Sacrificial Gambit",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_087218186.html",
     "date": "2026-12-09T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+  },
+  {
+    "uid": "11_29",
+    "novelId": 11,
+    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
+    "num": 29,
+    "fullTitle": "Chapter 29: Master Ye, You Are... Fierce!",
+    "chapterTitle": "Chapter 29: Master Ye, You Are... Fierce!",
+    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_0887396749.html",
+    "date": "2026-12-09T06:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
+    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
+  },
+  {
+    "uid": "4_157",
+    "novelId": 4,
+    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
+    "num": 157,
+    "fullTitle": "Chapter 157: One Can’t Very Well Complain That the Master Isn’t Chaste Enough, Can One?",
+    "chapterTitle": "Chapter 157: One Can’t Very Well Complain That the Master Isn’t Chaste Enough, Can One?",
+    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_0698355553.html",
+    "date": "2026-12-09T06:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   },
   {
     "uid": "14_13",
@@ -2124,66 +2160,6 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "12_26",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 26,
-    "fullTitle": "Chapter 26: Crushing the Golden Core to Breed an Heir",
-    "chapterTitle": "Chapter 26: Crushing the Golden Core to Breed an Heir",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01976238941.html",
-    "date": "2026-12-08T13:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
-  },
-  {
-    "uid": "11_28",
-    "novelId": 11,
-    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
-    "num": 28,
-    "fullTitle": "Chapter 28: I Am Yours Now",
-    "chapterTitle": "Chapter 28: I Am Yours Now",
-    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_0147376837.html",
-    "date": "2026-12-08T13:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
-    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
-  },
-  {
-    "uid": "4_156",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 156,
-    "fullTitle": "Chapter 156: A Pure Body?",
-    "chapterTitle": "Chapter 156: A Pure Body?",
-    "link": "https://en.skyworldtl.com/2026/11/the-villain-disciples-are-all-simps_02003063665.html",
-    "date": "2026-12-08T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
-  },
-  {
-    "uid": "9_36",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 36,
-    "fullTitle": "Chapter 36: Reorganizing the Guard",
-    "chapterTitle": "Chapter 36: Reorganizing the Guard",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0662655733.html",
-    "date": "2026-12-08T13:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
-  },
-  {
-    "uid": "10_34",
-    "novelId": 10,
-    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
-    "num": 34,
-    "fullTitle": "Chapter 34: Dragging Bai Jin'er into the Water",
-    "chapterTitle": "Chapter 34: Dragging Bai Jin'er into the Water",
-    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_01076959251.html",
-    "date": "2026-12-08T13:00:00+00:00",
-    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
-    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
-  },
-  {
     "uid": "7_48",
     "novelId": 7,
     "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
@@ -2208,6 +2184,18 @@
     "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
   },
   {
+    "uid": "11_28",
+    "novelId": 11,
+    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
+    "num": 28,
+    "fullTitle": "Chapter 28: I Am Yours Now",
+    "chapterTitle": "Chapter 28: I Am Yours Now",
+    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_0147376837.html",
+    "date": "2026-12-08T13:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
+    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
+  },
+  {
     "uid": "8_46",
     "novelId": 8,
     "novelTitle": "My Childhood Friends Are All Game Bosses",
@@ -2218,6 +2206,18 @@
     "date": "2026-12-08T13:00:00+00:00",
     "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
     "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
+    "uid": "12_26",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 26,
+    "fullTitle": "Chapter 26: Crushing the Golden Core to Breed an Heir",
+    "chapterTitle": "Chapter 26: Crushing the Golden Core to Breed an Heir",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01976238941.html",
+    "date": "2026-12-08T13:00:00+00:00",
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
   },
   {
     "uid": "14_12",
@@ -2232,6 +2232,42 @@
     "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
   },
   {
+    "uid": "4_156",
+    "novelId": 4,
+    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
+    "num": 156,
+    "fullTitle": "Chapter 156: A Pure Body?",
+    "chapterTitle": "Chapter 156: A Pure Body?",
+    "link": "https://en.skyworldtl.com/2026/11/the-villain-disciples-are-all-simps_02003063665.html",
+    "date": "2026-12-08T13:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
+  },
+  {
+    "uid": "10_34",
+    "novelId": 10,
+    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
+    "num": 34,
+    "fullTitle": "Chapter 34: Dragging Bai Jin'er into the Water",
+    "chapterTitle": "Chapter 34: Dragging Bai Jin'er into the Water",
+    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_01076959251.html",
+    "date": "2026-12-08T13:00:00+00:00",
+    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
+    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+  },
+  {
+    "uid": "9_36",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 36,
+    "fullTitle": "Chapter 36: Reorganizing the Guard",
+    "chapterTitle": "Chapter 36: Reorganizing the Guard",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0662655733.html",
+    "date": "2026-12-08T13:00:00+00:00",
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
+  },
+  {
     "uid": "3_263",
     "novelId": 3,
     "novelTitle": "I Saved the Entire Sect by Slacking Off",
@@ -2244,18 +2280,6 @@
     "novelLink": "https://en.novelskyworld.com/p/i-saved-entire-sect-by-slacking-off.html"
   },
   {
-    "uid": "5_167",
-    "novelId": 5,
-    "novelTitle": "Severing Ties: The Sect Regrets My Departure",
-    "num": 167,
-    "fullTitle": "Chapter 167: Ghost Soldiers Block the Path, the Spider Lily Falls!",
-    "chapterTitle": "Chapter 167: Ghost Soldiers Block the Path, the Spider Lily Falls!",
-    "link": "https://en.novelskyworld.com/2026/12/confined-in-forbidden-ground-for-500_01313996640.html",
-    "date": "2026-12-08T09:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/severing-ties-the-sect-regrets-my-departure.webp",
-    "novelLink": "https://en.skyworldtl.com/p/confined-in-forbidden-ground-for-500.html"
-  },
-  {
     "uid": "6_131",
     "novelId": 6,
     "novelTitle": "Great Ming: The Corrupt Official Drags a Coffin to Protest, Driving Emperor Hongwu Mad!",
@@ -2266,6 +2290,18 @@
     "date": "2026-12-08T09:00:00+00:00",
     "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/great-ming-corrupt-official-drags-a-coffin.webp",
     "novelLink": "https://en.skyworldtl.com/p/great-ming-corrupt-official-drags.html"
+  },
+  {
+    "uid": "5_167",
+    "novelId": 5,
+    "novelTitle": "Severing Ties: The Sect Regrets My Departure",
+    "num": 167,
+    "fullTitle": "Chapter 167: Ghost Soldiers Block the Path, the Spider Lily Falls!",
+    "chapterTitle": "Chapter 167: Ghost Soldiers Block the Path, the Spider Lily Falls!",
+    "link": "https://en.novelskyworld.com/2026/12/confined-in-forbidden-ground-for-500_01313996640.html",
+    "date": "2026-12-08T09:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/severing-ties-the-sect-regrets-my-departure.webp",
+    "novelLink": "https://en.skyworldtl.com/p/confined-in-forbidden-ground-for-500.html"
   },
   {
     "uid": "3_262",
@@ -2292,6 +2328,18 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
+    "uid": "10_33",
+    "novelId": 10,
+    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
+    "num": 33,
+    "fullTitle": "Chapter 33: Here Comes a Top-Ranked Big Shot!",
+    "chapterTitle": "Chapter 33: Here Comes a Top-Ranked Big Shot!",
+    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0604821091.html",
+    "date": "2026-12-08T06:00:00+00:00",
+    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
+    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+  },
+  {
     "uid": "4_155",
     "novelId": 4,
     "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
@@ -2316,6 +2364,30 @@
     "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
   },
   {
+    "uid": "9_35",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 35,
+    "fullTitle": "Chapter 35: Peril on All Sides",
+    "chapterTitle": "Chapter 35: Peril on All Sides",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_01416304887.html",
+    "date": "2026-12-08T06:00:00+00:00",
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
+  },
+  {
+    "uid": "12_25",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 25,
+    "fullTitle": "Chapter 25: The Searing Beast Seal",
+    "chapterTitle": "Chapter 25: The Searing Beast Seal",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01790362998.html",
+    "date": "2026-12-08T06:00:00+00:00",
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+  },
+  {
     "uid": "7_47",
     "novelId": 7,
     "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
@@ -2326,18 +2398,6 @@
     "date": "2026-12-08T06:00:00+00:00",
     "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
     "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
-  },
-  {
-    "uid": "13_18",
-    "novelId": 13,
-    "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
-    "num": 18,
-    "fullTitle": "Chapter 18: I’ll Chop Yours Off and Take It!",
-    "chapterTitle": "Chapter 18: I’ll Chop Yours Off and Take It!",
-    "link": "https://en.skyworldtl.com/2026/12/transmigrated-as-villain-yandere_01820529912.html",
-    "date": "2026-12-08T06:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/transmigrated-as-the-villain-the-yandere-heroines-throw-themselves-at-me.webp?v=1795996245583",
-    "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
   },
   {
     "uid": "11_27",
@@ -2376,40 +2436,16 @@
     "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
   },
   {
-    "uid": "12_25",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 25,
-    "fullTitle": "Chapter 25: The Searing Beast Seal",
-    "chapterTitle": "Chapter 25: The Searing Beast Seal",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01790362998.html",
+    "uid": "13_18",
+    "novelId": 13,
+    "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
+    "num": 18,
+    "fullTitle": "Chapter 18: I’ll Chop Yours Off and Take It!",
+    "chapterTitle": "Chapter 18: I’ll Chop Yours Off and Take It!",
+    "link": "https://en.skyworldtl.com/2026/12/transmigrated-as-villain-yandere_01820529912.html",
     "date": "2026-12-08T06:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
-  },
-  {
-    "uid": "10_33",
-    "novelId": 10,
-    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
-    "num": 33,
-    "fullTitle": "Chapter 33: Here Comes a Top-Ranked Big Shot!",
-    "chapterTitle": "Chapter 33: Here Comes a Top-Ranked Big Shot!",
-    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0604821091.html",
-    "date": "2026-12-08T06:00:00+00:00",
-    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
-    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
-  },
-  {
-    "uid": "9_35",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 35,
-    "fullTitle": "Chapter 35: Peril on All Sides",
-    "chapterTitle": "Chapter 35: Peril on All Sides",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_01416304887.html",
-    "date": "2026-12-08T06:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/transmigrated-as-the-villain-the-yandere-heroines-throw-themselves-at-me.webp?v=1795996245583",
+    "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
   },
   {
     "uid": "3_261",
@@ -2508,28 +2544,16 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "7_46",
-    "novelId": 7,
-    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
-    "num": 46,
-    "fullTitle": "Chapter 46: The Prince Regent's Rebellion (Part 21)",
-    "chapterTitle": "Chapter 46: The Prince Regent's Rebellion (Part 21)",
-    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_0891242488.html",
+    "uid": "11_26",
+    "novelId": 11,
+    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
+    "num": 26,
+    "fullTitle": "Chapter 26: If the Spirit Stones Are Right, Selling Myself Is Acceptable",
+    "chapterTitle": "Chapter 26: If the Spirit Stones Are Right, Selling Myself Is Acceptable",
+    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_089262547.html",
     "date": "2026-12-07T13:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
-  },
-  {
-    "uid": "9_34",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 34,
-    "fullTitle": "Chapter 34: Small Officials, Astronomical Greed",
-    "chapterTitle": "Chapter 34: Small Officials, Astronomical Greed",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0208939225.html",
-    "date": "2026-12-07T13:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
+    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
     "uid": "10_32",
@@ -2544,16 +2568,16 @@
     "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
   },
   {
-    "uid": "12_24",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 24,
-    "fullTitle": "Chapter 24: Capturing a Demoness",
-    "chapterTitle": "Chapter 24: Capturing a Demoness",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_0235724562.html",
+    "uid": "9_34",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 34,
+    "fullTitle": "Chapter 34: Small Officials, Astronomical Greed",
+    "chapterTitle": "Chapter 34: Small Officials, Astronomical Greed",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0208939225.html",
     "date": "2026-12-07T13:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
   },
   {
     "uid": "14_10",
@@ -2604,16 +2628,28 @@
     "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   },
   {
-    "uid": "11_26",
-    "novelId": 11,
-    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
-    "num": 26,
-    "fullTitle": "Chapter 26: If the Spirit Stones Are Right, Selling Myself Is Acceptable",
-    "chapterTitle": "Chapter 26: If the Spirit Stones Are Right, Selling Myself Is Acceptable",
-    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_089262547.html",
+    "uid": "7_46",
+    "novelId": 7,
+    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
+    "num": 46,
+    "fullTitle": "Chapter 46: The Prince Regent's Rebellion (Part 21)",
+    "chapterTitle": "Chapter 46: The Prince Regent's Rebellion (Part 21)",
+    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_0891242488.html",
     "date": "2026-12-07T13:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
-    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
+    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
+  },
+  {
+    "uid": "12_24",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 24,
+    "fullTitle": "Chapter 24: Capturing a Demoness",
+    "chapterTitle": "Chapter 24: Capturing a Demoness",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_0235724562.html",
+    "date": "2026-12-07T13:00:00+00:00",
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
   },
   {
     "uid": "3_258",
@@ -2676,28 +2712,16 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "8_43",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 43,
-    "fullTitle": "Chapter 43: Fairy Sister, You Had Better Stay Your Hand",
-    "chapterTitle": "Chapter 43: Fairy Sister, You Had Better Stay Your Hand",
-    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0542978949.html",
+    "uid": "1_169",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 169,
+    "fullTitle": "Chapter 169: Pristine Blood",
+    "chapterTitle": "Chapter 169: Pristine Blood",
+    "link": "https://en.novelskyworld.com/2026/12/chapter-169-pristine-blood.html",
     "date": "2026-12-07T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
-  },
-  {
-    "uid": "14_9",
-    "novelId": 14,
-    "novelTitle": "My Inner Voice Terrified My Rebel Family",
-    "num": 9,
-    "fullTitle": "Chapter 9: Jinghui Nunnery Goes Up in Flames",
-    "chapterTitle": "Chapter 9: Jinghui Nunnery Goes Up in Flames",
-    "link": "https://en.skyworldtl.com/2026/12/my-inner-voice-terrified-my-rebel_01865981496.html",
-    "date": "2026-12-07T06:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/my-inner-voice-terrified-my-rebel-family.webp?v=1796247272613",
-    "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
   },
   {
     "uid": "4_153",
@@ -2712,28 +2736,16 @@
     "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   },
   {
-    "uid": "11_25",
-    "novelId": 11,
-    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
-    "num": 25,
-    "fullTitle": "Chapter 25: I Am Only Interested in Spirit Stones",
-    "chapterTitle": "Chapter 25: I Am Only Interested in Spirit Stones",
-    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01282581749.html",
+    "uid": "8_43",
+    "novelId": 8,
+    "novelTitle": "My Childhood Friends Are All Game Bosses",
+    "num": 43,
+    "fullTitle": "Chapter 43: Fairy Sister, You Had Better Stay Your Hand",
+    "chapterTitle": "Chapter 43: Fairy Sister, You Had Better Stay Your Hand",
+    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_0542978949.html",
     "date": "2026-12-07T06:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
-    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
-  },
-  {
-    "uid": "13_16",
-    "novelId": 13,
-    "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
-    "num": 16,
-    "fullTitle": "Chapter 16: Are You That Henpecked, Bro?",
-    "chapterTitle": "Chapter 16: Are You That Henpecked, Bro?",
-    "link": "https://en.skyworldtl.com/2026/12/transmigrated-as-villain-yandere_01927669844.html",
-    "date": "2026-12-07T06:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/transmigrated-as-the-villain-the-yandere-heroines-throw-themselves-at-me.webp?v=1795996245583",
-    "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
+    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
   },
   {
     "uid": "12_23",
@@ -2748,28 +2760,16 @@
     "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
   },
   {
-    "uid": "10_31",
-    "novelId": 10,
-    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
-    "num": 31,
-    "fullTitle": "Chapter 31: You Cheated Your Way to Victory",
-    "chapterTitle": "Chapter 31: You Cheated Your Way to Victory",
-    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_01351584249.html",
+    "uid": "13_16",
+    "novelId": 13,
+    "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
+    "num": 16,
+    "fullTitle": "Chapter 16: Are You That Henpecked, Bro?",
+    "chapterTitle": "Chapter 16: Are You That Henpecked, Bro?",
+    "link": "https://en.skyworldtl.com/2026/12/transmigrated-as-villain-yandere_01927669844.html",
     "date": "2026-12-07T06:00:00+00:00",
-    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
-    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
-  },
-  {
-    "uid": "1_169",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 169,
-    "fullTitle": "Chapter 169: Pristine Blood",
-    "chapterTitle": "Chapter 169: Pristine Blood",
-    "link": "https://en.novelskyworld.com/2026/12/chapter-169-pristine-blood.html",
-    "date": "2026-12-07T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/transmigrated-as-the-villain-the-yandere-heroines-throw-themselves-at-me.webp?v=1795996245583",
+    "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
   },
   {
     "uid": "9_33",
@@ -2794,6 +2794,42 @@
     "date": "2026-12-07T06:00:00+00:00",
     "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
     "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
+  },
+  {
+    "uid": "14_9",
+    "novelId": 14,
+    "novelTitle": "My Inner Voice Terrified My Rebel Family",
+    "num": 9,
+    "fullTitle": "Chapter 9: Jinghui Nunnery Goes Up in Flames",
+    "chapterTitle": "Chapter 9: Jinghui Nunnery Goes Up in Flames",
+    "link": "https://en.skyworldtl.com/2026/12/my-inner-voice-terrified-my-rebel_01865981496.html",
+    "date": "2026-12-07T06:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/my-inner-voice-terrified-my-rebel-family.webp?v=1796247272613",
+    "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
+  },
+  {
+    "uid": "10_31",
+    "novelId": 10,
+    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
+    "num": 31,
+    "fullTitle": "Chapter 31: You Cheated Your Way to Victory",
+    "chapterTitle": "Chapter 31: You Cheated Your Way to Victory",
+    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_01351584249.html",
+    "date": "2026-12-07T06:00:00+00:00",
+    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
+    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+  },
+  {
+    "uid": "11_25",
+    "novelId": 11,
+    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
+    "num": 25,
+    "fullTitle": "Chapter 25: I Am Only Interested in Spirit Stones",
+    "chapterTitle": "Chapter 25: I Am Only Interested in Spirit Stones",
+    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01282581749.html",
+    "date": "2026-12-07T06:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
+    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
     "uid": "3_256",
@@ -2892,18 +2928,6 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "4_152",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 152,
-    "fullTitle": "Chapter 152: Why Her?!",
-    "chapterTitle": "Chapter 152: Why Her?!",
-    "link": "https://en.skyworldtl.com/2026/11/the-villain-disciples-are-all-simps_01323983249.html",
-    "date": "2026-12-06T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
-  },
-  {
     "uid": "10_30",
     "novelId": 10,
     "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
@@ -2928,6 +2952,18 @@
     "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
+    "uid": "1_168",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 168,
+    "fullTitle": "Chapter 168: The Imperial Son-in-Law? I Never Consented!",
+    "chapterTitle": "Chapter 168: The Imperial Son-in-Law? I Never Consented!",
+    "link": "https://en.novelskyworld.com/2026/12/chapter-168-imperial-son-in-law-i-never.html",
+    "date": "2026-12-06T13:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+  },
+  {
     "uid": "7_44",
     "novelId": 7,
     "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
@@ -2940,16 +2976,16 @@
     "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
   },
   {
-    "uid": "1_168",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 168,
-    "fullTitle": "Chapter 168: The Imperial Son-in-Law? I Never Consented!",
-    "chapterTitle": "Chapter 168: The Imperial Son-in-Law? I Never Consented!",
-    "link": "https://en.novelskyworld.com/2026/12/chapter-168-imperial-son-in-law-i-never.html",
+    "uid": "4_152",
+    "novelId": 4,
+    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
+    "num": 152,
+    "fullTitle": "Chapter 152: Why Her?!",
+    "chapterTitle": "Chapter 152: Why Her?!",
+    "link": "https://en.skyworldtl.com/2026/11/the-villain-disciples-are-all-simps_01323983249.html",
     "date": "2026-12-06T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   },
   {
     "uid": "14_8",
@@ -2964,18 +3000,6 @@
     "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
   },
   {
-    "uid": "9_32",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 32,
-    "fullTitle": "Chapter 32: An Imperial Edict Arrives!",
-    "chapterTitle": "Chapter 32: An Imperial Edict Arrives!",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_01409437959.html",
-    "date": "2026-12-06T13:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
-  },
-  {
     "uid": "8_42",
     "novelId": 8,
     "novelTitle": "My Childhood Friends Are All Game Bosses",
@@ -2986,6 +3010,18 @@
     "date": "2026-12-06T13:00:00+00:00",
     "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
     "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
+    "uid": "9_32",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 32,
+    "fullTitle": "Chapter 32: An Imperial Edict Arrives!",
+    "chapterTitle": "Chapter 32: An Imperial Edict Arrives!",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_01409437959.html",
+    "date": "2026-12-06T13:00:00+00:00",
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
   },
   {
     "uid": "12_22",
@@ -3012,18 +3048,6 @@
     "novelLink": "https://en.novelskyworld.com/p/i-saved-entire-sect-by-slacking-off.html"
   },
   {
-    "uid": "5_161",
-    "novelId": 5,
-    "novelTitle": "Severing Ties: The Sect Regrets My Departure",
-    "num": 161,
-    "fullTitle": "Chapter 161: On the Day of Cold Dew, United We Exterminate Qingxuan!",
-    "chapterTitle": "Chapter 161: On the Day of Cold Dew, United We Exterminate Qingxuan!",
-    "link": "https://en.novelskyworld.com/2026/12/confined-in-forbidden-ground-for-500_01294897090.html",
-    "date": "2026-12-06T09:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/severing-ties-the-sect-regrets-my-departure.webp",
-    "novelLink": "https://en.skyworldtl.com/p/confined-in-forbidden-ground-for-500.html"
-  },
-  {
     "uid": "6_127",
     "novelId": 6,
     "novelTitle": "Great Ming: The Corrupt Official Drags a Coffin to Protest, Driving Emperor Hongwu Mad!",
@@ -3034,6 +3058,18 @@
     "date": "2026-12-06T09:00:00+00:00",
     "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/great-ming-corrupt-official-drags-a-coffin.webp",
     "novelLink": "https://en.skyworldtl.com/p/great-ming-corrupt-official-drags.html"
+  },
+  {
+    "uid": "5_161",
+    "novelId": 5,
+    "novelTitle": "Severing Ties: The Sect Regrets My Departure",
+    "num": 161,
+    "fullTitle": "Chapter 161: On the Day of Cold Dew, United We Exterminate Qingxuan!",
+    "chapterTitle": "Chapter 161: On the Day of Cold Dew, United We Exterminate Qingxuan!",
+    "link": "https://en.novelskyworld.com/2026/12/confined-in-forbidden-ground-for-500_01294897090.html",
+    "date": "2026-12-06T09:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/severing-ties-the-sect-regrets-my-departure.webp",
+    "novelLink": "https://en.skyworldtl.com/p/confined-in-forbidden-ground-for-500.html"
   },
   {
     "uid": "3_252",
@@ -3060,16 +3096,16 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "11_23",
-    "novelId": 11,
-    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
-    "num": 23,
-    "fullTitle": "Chapter 23: My Ex-Fiancée Begs for Forgiveness?",
-    "chapterTitle": "Chapter 23: My Ex-Fiancée Begs for Forgiveness?",
-    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01640947332.html",
+    "uid": "1_167",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 167,
+    "fullTitle": "Chapter 167: A Gallant Ghost Beneath the Blossoms",
+    "chapterTitle": "Chapter 167: A Gallant Ghost Beneath the Blossoms",
+    "link": "https://en.novelskyworld.com/2026/12/chapter-167-gallant-ghost-beneath.html",
     "date": "2026-12-06T06:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
-    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
   },
   {
     "uid": "14_7",
@@ -3084,30 +3120,6 @@
     "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
   },
   {
-    "uid": "9_31",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 31,
-    "fullTitle": "Chapter 31: Resisting the Law",
-    "chapterTitle": "Chapter 31: Resisting the Law",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0997650424.html",
-    "date": "2026-12-06T06:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
-  },
-  {
-    "uid": "12_21",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 21,
-    "fullTitle": "Chapter 21: Selling Senior Sister for Three Thousand Spirit Coins",
-    "chapterTitle": "Chapter 21: Selling Senior Sister for Three Thousand Spirit Coins",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_0245358253.html",
-    "date": "2026-12-06T06:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
-  },
-  {
     "uid": "13_14",
     "novelId": 13,
     "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
@@ -3120,16 +3132,28 @@
     "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
   },
   {
-    "uid": "7_43",
-    "novelId": 7,
-    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
-    "num": 43,
-    "fullTitle": "Chapter 43: The Prince Regent's Rebellion (Part 18)",
-    "chapterTitle": "Chapter 43: The Prince Regent's Rebellion (Part 18)",
-    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01443524685.html",
+    "uid": "11_23",
+    "novelId": 11,
+    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
+    "num": 23,
+    "fullTitle": "Chapter 23: My Ex-Fiancée Begs for Forgiveness?",
+    "chapterTitle": "Chapter 23: My Ex-Fiancée Begs for Forgiveness?",
+    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_01640947332.html",
     "date": "2026-12-06T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
+    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
+  },
+  {
+    "uid": "10_29",
+    "novelId": 10,
+    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
+    "num": 29,
+    "fullTitle": "Chapter 29: A Once-in-a-Millennium Cultivation Genius!",
+    "chapterTitle": "Chapter 29: A Once-in-a-Millennium Cultivation Genius!",
+    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_01527595866.html",
+    "date": "2026-12-06T06:00:00+00:00",
+    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
+    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
   },
   {
     "uid": "4_151",
@@ -3144,6 +3168,42 @@
     "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   },
   {
+    "uid": "9_31",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 31,
+    "fullTitle": "Chapter 31: Resisting the Law",
+    "chapterTitle": "Chapter 31: Resisting the Law",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0997650424.html",
+    "date": "2026-12-06T06:00:00+00:00",
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
+  },
+  {
+    "uid": "7_43",
+    "novelId": 7,
+    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
+    "num": 43,
+    "fullTitle": "Chapter 43: The Prince Regent's Rebellion (Part 18)",
+    "chapterTitle": "Chapter 43: The Prince Regent's Rebellion (Part 18)",
+    "link": "https://en.skyworldtl.com/2026/12/quick-transmigration-demon-venerable-is_01443524685.html",
+    "date": "2026-12-06T06:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
+  },
+  {
+    "uid": "12_21",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 21,
+    "fullTitle": "Chapter 21: Selling Senior Sister for Three Thousand Spirit Coins",
+    "chapterTitle": "Chapter 21: Selling Senior Sister for Three Thousand Spirit Coins",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_0245358253.html",
+    "date": "2026-12-06T06:00:00+00:00",
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+  },
+  {
     "uid": "8_41",
     "novelId": 8,
     "novelTitle": "My Childhood Friends Are All Game Bosses",
@@ -3154,30 +3214,6 @@
     "date": "2026-12-06T06:00:00+00:00",
     "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
     "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
-  },
-  {
-    "uid": "1_167",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 167,
-    "fullTitle": "Chapter 167: A Gallant Ghost Beneath the Blossoms",
-    "chapterTitle": "Chapter 167: A Gallant Ghost Beneath the Blossoms",
-    "link": "https://en.novelskyworld.com/2026/12/chapter-167-gallant-ghost-beneath.html",
-    "date": "2026-12-06T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
-  },
-  {
-    "uid": "10_29",
-    "novelId": 10,
-    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
-    "num": 29,
-    "fullTitle": "Chapter 29: A Once-in-a-Millennium Cultivation Genius!",
-    "chapterTitle": "Chapter 29: A Once-in-a-Millennium Cultivation Genius!",
-    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_01527595866.html",
-    "date": "2026-12-06T06:00:00+00:00",
-    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
-    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
   },
   {
     "uid": "3_251",
@@ -3276,6 +3312,42 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
+    "uid": "10_28",
+    "novelId": 10,
+    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
+    "num": 28,
+    "fullTitle": "Chapter 28: The Martial God Manual",
+    "chapterTitle": "Chapter 28: The Martial God Manual",
+    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_01376229842.html",
+    "date": "2026-12-05T13:00:00+00:00",
+    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
+    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+  },
+  {
+    "uid": "1_166",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 166,
+    "fullTitle": "Chapter 166: Journey to the Yellow Springs Together!",
+    "chapterTitle": "Chapter 166: Journey to the Yellow Springs Together!",
+    "link": "https://en.novelskyworld.com/2026/12/chapter-166-journey-to-yellow-springs.html",
+    "date": "2026-12-05T13:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+  },
+  {
+    "uid": "11_22",
+    "novelId": 11,
+    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
+    "num": 22,
+    "fullTitle": "Chapter 22: Great Divine Ability: The Heavenly Will Four Symbols Method!",
+    "chapterTitle": "Chapter 22: Great Divine Ability: The Heavenly Will Four Symbols Method!",
+    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_0218682057.html",
+    "date": "2026-12-05T13:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
+    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
+  },
+  {
     "uid": "9_30",
     "novelId": 9,
     "novelTitle": "From Castoff to Imperial Blade",
@@ -3300,28 +3372,16 @@
     "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
   },
   {
-    "uid": "1_166",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 166,
-    "fullTitle": "Chapter 166: Journey to the Yellow Springs Together!",
-    "chapterTitle": "Chapter 166: Journey to the Yellow Springs Together!",
-    "link": "https://en.novelskyworld.com/2026/12/chapter-166-journey-to-yellow-springs.html",
+    "uid": "4_150",
+    "novelId": 4,
+    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
+    "num": 150,
+    "fullTitle": "Chapter 150: Safe in the Pouch",
+    "chapterTitle": "Chapter 150: Safe in the Pouch",
+    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_01549251745.html",
     "date": "2026-12-05T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
-  },
-  {
-    "uid": "8_40",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 40,
-    "fullTitle": "Chapter 40: Do You Want to Dance Too?",
-    "chapterTitle": "Chapter 40: Do You Want to Dance Too?",
-    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_01598721648.html",
-    "date": "2026-12-05T13:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
+    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   },
   {
     "uid": "12_20",
@@ -3336,28 +3396,16 @@
     "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
   },
   {
-    "uid": "10_28",
-    "novelId": 10,
-    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
-    "num": 28,
-    "fullTitle": "Chapter 28: The Martial God Manual",
-    "chapterTitle": "Chapter 28: The Martial God Manual",
-    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_01376229842.html",
+    "uid": "8_40",
+    "novelId": 8,
+    "novelTitle": "My Childhood Friends Are All Game Bosses",
+    "num": 40,
+    "fullTitle": "Chapter 40: Do You Want to Dance Too?",
+    "chapterTitle": "Chapter 40: Do You Want to Dance Too?",
+    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_01598721648.html",
     "date": "2026-12-05T13:00:00+00:00",
-    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
-    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
-  },
-  {
-    "uid": "4_150",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 150,
-    "fullTitle": "Chapter 150: Safe in the Pouch",
-    "chapterTitle": "Chapter 150: Safe in the Pouch",
-    "link": "https://en.novelskyworld.com/2026/11/the-villain-disciples-are-all-simps_01549251745.html",
-    "date": "2026-12-05T13:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
+    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
   },
   {
     "uid": "7_42",
@@ -3370,18 +3418,6 @@
     "date": "2026-12-05T13:00:00+00:00",
     "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
     "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
-  },
-  {
-    "uid": "11_22",
-    "novelId": 11,
-    "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
-    "num": 22,
-    "fullTitle": "Chapter 22: Great Divine Ability: The Heavenly Will Four Symbols Method!",
-    "chapterTitle": "Chapter 22: Great Divine Ability: The Heavenly Will Four Symbols Method!",
-    "link": "https://en.skyworldtl.com/2026/12/how-did-i-mere-handyman-become-father_0218682057.html",
-    "date": "2026-12-05T13:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/how-did-i-a-mere-handyman-become-the-father-of-the-sect-masters-child.webp?v=1795564667867",
-    "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
     "uid": "3_248",
@@ -3444,78 +3480,6 @@
     "novelLink": "https://en.novelskyworld.com/p/when-entire-sect-read-my-thoughts-plot.html"
   },
   {
-    "uid": "13_12",
-    "novelId": 13,
-    "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
-    "num": 12,
-    "fullTitle": "Chapter 12: Are You Trying to Make Me Sleep Under a Bridge, Student Xu?",
-    "chapterTitle": "Chapter 12: Are You Trying to Make Me Sleep Under a Bridge, Student Xu?",
-    "link": "https://en.skyworldtl.com/2026/12/transmigrated-as-villain-yandere_01474692591.html",
-    "date": "2026-12-05T06:00:00+00:00",
-    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/transmigrated-as-the-villain-the-yandere-heroines-throw-themselves-at-me.webp?v=1795996245583",
-    "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
-  },
-  {
-    "uid": "1_165",
-    "novelId": 1,
-    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
-    "num": 165,
-    "fullTitle": "Chapter 165: A Tale of Butterflies and Deception",
-    "chapterTitle": "Chapter 165: A Tale of Butterflies and Deception",
-    "link": "https://en.novelskyworld.com/2026/12/chapter-165-tale-of-butterflies-and.html",
-    "date": "2026-12-05T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
-    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
-  },
-  {
-    "uid": "12_19",
-    "novelId": 12,
-    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
-    "num": 19,
-    "fullTitle": "Chapter 19: The Second Choice",
-    "chapterTitle": "Chapter 19: The Second Choice",
-    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01007467043.html",
-    "date": "2026-12-05T06:00:00+00:00",
-    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
-    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
-  },
-  {
-    "uid": "10_27",
-    "novelId": 10,
-    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
-    "num": 27,
-    "fullTitle": "Chapter 27: The Mysterious Space",
-    "chapterTitle": "Chapter 27: The Mysterious Space",
-    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0699825786.html",
-    "date": "2026-12-05T06:00:00+00:00",
-    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
-    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
-  },
-  {
-    "uid": "8_39",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 39,
-    "fullTitle": "Chapter 39: Fairy Yuxi",
-    "chapterTitle": "Chapter 39: Fairy Yuxi",
-    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_01851763490.html",
-    "date": "2026-12-05T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
-  },
-  {
-    "uid": "9_29",
-    "novelId": 9,
-    "novelTitle": "From Castoff to Imperial Blade",
-    "num": 29,
-    "fullTitle": "Chapter 29: Probationary Centurion",
-    "chapterTitle": "Chapter 29: Probationary Centurion",
-    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0832402804.html",
-    "date": "2026-12-05T06:00:00+00:00",
-    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
-  },
-  {
     "uid": "4_149",
     "novelId": 4,
     "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
@@ -3540,6 +3504,18 @@
     "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
   },
   {
+    "uid": "10_27",
+    "novelId": 10,
+    "novelTitle": "Who Allowed This Ruthless Bandit to Cultivate?!",
+    "num": 27,
+    "fullTitle": "Chapter 27: The Mysterious Space",
+    "chapterTitle": "Chapter 27: The Mysterious Space",
+    "link": "https://en.skyworldtl.com/2026/12/who-allowed-this-ruthless-bandit-to_0699825786.html",
+    "date": "2026-12-05T06:00:00+00:00",
+    "novelCover": "https://p6-novel-sign.byteimg.com/novel-pic/1750ea6515b33a015828ecb97cbd00dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1795274772&x-signature=g3lJjQ2xiqkpKFxixpniHHfCqD8%3D",
+    "novelLink": "https://en.skyworldtl.com/p/who-allowed-this-ruthless-bandit-to.html"
+  },
+  {
     "uid": "11_21",
     "novelId": 11,
     "novelTitle": "How Did I, a Mere Handyman, Become the Father of the Sect Master's Child?",
@@ -3552,6 +3528,30 @@
     "novelLink": "https://en.skyworldtl.com/p/how-did-i-mere-handyman-become-father.html"
   },
   {
+    "uid": "8_39",
+    "novelId": 8,
+    "novelTitle": "My Childhood Friends Are All Game Bosses",
+    "num": 39,
+    "fullTitle": "Chapter 39: Fairy Yuxi",
+    "chapterTitle": "Chapter 39: Fairy Yuxi",
+    "link": "https://en.skyworldtl.com/2026/12/my-childhood-friends-are-all-game_01851763490.html",
+    "date": "2026-12-05T06:00:00+00:00",
+    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
+  },
+  {
+    "uid": "1_165",
+    "novelId": 1,
+    "novelTitle": "After Severing Ties, The Prince’s Family Regrets It For Life",
+    "num": 165,
+    "fullTitle": "Chapter 165: A Tale of Butterflies and Deception",
+    "chapterTitle": "Chapter 165: A Tale of Butterflies and Deception",
+    "link": "https://en.novelskyworld.com/2026/12/chapter-165-tale-of-butterflies-and.html",
+    "date": "2026-12-05T06:00:00+00:00",
+    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi44S8d8HI6VSRqi3PClNXsCSwy23aHJv4Hmk3Y_HdpekCGzMEhtAnfAOrCSV-aDh3J4vfa2Sgnpe_IRrjlIkfUrIM0-9Vu-t9x1Opsz2ab4P394JnXrYax-y0Af90QY50xvyEb948xN14er5db6c6LEJM-PSi867VfU-T_EYHha-j9oCElXs5Ik0rn0HTf/s0-rw/1000134866.webp",
+    "novelLink": "https://en.novelskyworld.com/p/after-severing-ties-princes-family.html"
+  },
+  {
     "uid": "14_5",
     "novelId": 14,
     "novelTitle": "My Inner Voice Terrified My Rebel Family",
@@ -3562,6 +3562,42 @@
     "date": "2026-12-05T06:00:00+00:00",
     "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/my-inner-voice-terrified-my-rebel-family.webp?v=1796247272613",
     "novelLink": "https://en.skyworldtl.com/p/my-inner-voice-terrified-my-rebel-family.html"
+  },
+  {
+    "uid": "12_19",
+    "novelId": 12,
+    "novelTitle": "Villain: Master and Senior Sister, I'm Begging You",
+    "num": 19,
+    "fullTitle": "Chapter 19: The Second Choice",
+    "chapterTitle": "Chapter 19: The Second Choice",
+    "link": "https://en.skyworldtl.com/2026/12/villain-master-and-senior-sister-im_01007467043.html",
+    "date": "2026-12-05T06:00:00+00:00",
+    "novelCover": "https://cdn.novelupdates.com/images/2025/05/Villain-Master-and-Senior-Sister-Im-Begging-You.png",
+    "novelLink": "https://en.skyworldtl.com/p/villain-master-and-senior-sister-im.html"
+  },
+  {
+    "uid": "13_12",
+    "novelId": 13,
+    "novelTitle": "Transmigrated as the Villain, the Yandere Heroines Throw Themselves at Me!",
+    "num": 12,
+    "fullTitle": "Chapter 12: Are You Trying to Make Me Sleep Under a Bridge, Student Xu?",
+    "chapterTitle": "Chapter 12: Are You Trying to Make Me Sleep Under a Bridge, Student Xu?",
+    "link": "https://en.skyworldtl.com/2026/12/transmigrated-as-villain-yandere_01474692591.html",
+    "date": "2026-12-05T06:00:00+00:00",
+    "novelCover": "https://cdn.skyworldtl.com/gh/rrrtfdeee-art/nsw-en-public@main/covers/transmigrated-as-the-villain-the-yandere-heroines-throw-themselves-at-me.webp?v=1795996245583",
+    "novelLink": "https://en.skyworldtl.com/p/transmigrated-as-villain-yandere.html"
+  },
+  {
+    "uid": "9_29",
+    "novelId": 9,
+    "novelTitle": "From Castoff to Imperial Blade",
+    "num": 29,
+    "fullTitle": "Chapter 29: Probationary Centurion",
+    "chapterTitle": "Chapter 29: Probationary Centurion",
+    "link": "https://en.skyworldtl.com/2026/12/after-being-expelled-from-princes_0832402804.html",
+    "date": "2026-12-05T06:00:00+00:00",
+    "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
+    "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
   },
   {
     "uid": "3_246",
@@ -5362,41 +5398,5 @@
     "date": "2026-11-30T06:00:00+00:00",
     "novelCover": "https://i2.novel543.com/thumb/300x420/20250201/040153112056.jpg",
     "novelLink": "https://en.skyworldtl.com/p/after-being-expelled-from-princes.html"
-  },
-  {
-    "uid": "8_29",
-    "novelId": 8,
-    "novelTitle": "My Childhood Friends Are All Game Bosses",
-    "num": 29,
-    "fullTitle": "Chapter 29: Definitely Easy to Bully",
-    "chapterTitle": "Chapter 29: Definitely Easy to Bully",
-    "link": "https://en.skyworldtl.com/2026/11/my-childhood-friends-are-all-game_02108549771.html",
-    "date": "2026-11-30T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/1f/5e/1f5e19a6a7b4eef30c815665d89adaa6.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/my-childhood-friends-are-all-game-bosses.html"
-  },
-  {
-    "uid": "7_31",
-    "novelId": 7,
-    "novelTitle": "Quick Transmigration: The Demon Venerable Is Righteously Evil",
-    "num": 31,
-    "fullTitle": "Chapter 31: The Prince Regent's Rebellion (Part 6)",
-    "chapterTitle": "Chapter 31: The Prince Regent's Rebellion (Part 6)",
-    "link": "https://en.skyworldtl.com/2026/11/quick-transmigration-demon-venerable-is_01214243670.html",
-    "date": "2026-11-30T06:00:00+00:00",
-    "novelCover": "https://img22.ixdzs.com/b7/ac/b7ac7c2a161c7621d244c0d294c6e4bc.jpg",
-    "novelLink": "https://en.skyworldtl.com/p/quick-transmigration-demon-venerable-is.html"
-  },
-  {
-    "uid": "4_139",
-    "novelId": 4,
-    "novelTitle": "The Villain Disciples Are All Simps? The Slacking Shizun Runs Wild",
-    "num": 139,
-    "fullTitle": "Chapter 139: We're Back!",
-    "chapterTitle": "Chapter 139: We're Back!",
-    "link": "https://en.novelskyworld.com/2026/11/chapter-139-were-back.html",
-    "date": "2026-11-30T06:00:00+00:00",
-    "novelCover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRumG-LIGNPcQHbAOC-e9O_rKtrhIc-Vm9P0LZSNMEKTxYFXfzN7BU_Drrmtmnl5KhH4108gr8H3UaK8zigIHWljJFJnqRStJqJr1Pnumz2bhT3QrP4Vv4NVtQXcvnG4chfKTMhia_wELuIpO0CampiwV09Bx6DrMGWZ3zTAK6YGX1YFvifV_JppW_70Av/s1264/cover.webp",
-    "novelLink": "https://en.novelskyworld.com/p/the-villain-disciples-are-all-simps.html"
   }
 ]
